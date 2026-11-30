@@ -1,0 +1,4 @@
+/* Grade the original photograph in place, without replacing real details. */
+.cook-print img[src="assets/cooks/anastasia.webp"] {
+  filter: brightness(1.025) contrast(1.055) saturate(1.16);
+}
