@@ -424,6 +424,29 @@ a.primary { text-align:center; text-decoration:none; }
 
 /* Legacy section URLs remain usable after the landing page changes. */
 .legacy-anchor { position:absolute; inset:0 auto auto 0; width:1px; height:1px; pointer-events:none; scroll-margin-top:14px; }
-/* A stand-alone fitness card keeps the paper dimensions of the first pair. */
-.tariffs > .tariff:only-child { grid-column:1/3; width:calc((100% - 12px)/2); justify-self:center; }
-@media(max-width:374px){.tariffs > .tariff:only-child {width:calc((100% - 9px)/2);}}
+
+/* Contacts and documents */
+.footer-neat { display:grid; gap:15px; padding-block:26px 27px; font-size:14px; }
+.footer-lockup { display:flex; gap:11px; align-items:center; }
+.footer-lockup img { width:38px; height:38px; object-fit:contain; flex:none; }
+.footer-name,.footer-place,.footer-requisites p { margin:0; }
+.footer-name { color:var(--ink); font-size:clamp(14px,4.3vw,17px); font-weight:850; line-height:1.16; }
+.footer-place { color:var(--muted); font-size:12px; line-height:1.25; margin-top:4px; }
+.footer-inset { padding:16px 15px 7px; }
+.footer-neat h2 { color:var(--ink); margin:0; font:800 14px/1.2 system-ui; }
+.footer-neat h2::after { display:none; }
+.footer-contacts { display:grid; row-gap:0; margin-bottom:8px; }
+.footer-contacts a { min-height:44px; display:flex; align-items:center; width:fit-content; max-width:100%; overflow-wrap:anywhere; text-underline-offset:3px; }
+.footer-phone { font-size:17px; font-weight:800; text-decoration:none; }
+.footer-neat nav { gap:0; margin:0; padding-top:13px; background:var(--pencil-rule) center top/100% 4px no-repeat; }
+.footer-neat nav a { min-height:44px; display:flex; justify-content:space-between; align-items:center; gap:10px; line-height:1.25; text-decoration:none; padding-block:5px; }
+.footer-neat nav a span:first-child { text-decoration:underline; text-underline-offset:3px; }
+.footer-neat nav a span:last-child { color:var(--muted); font-size:21px; }
+.footer-requisites { color:var(--muted); font-size:12px; line-height:1.45; padding:0 3px; }
+.footer-requisites p { font-weight:750; margin-bottom:4px; }
+.footer-requisites dl { display:flex; flex-wrap:wrap; gap:4px 16px; margin:0; }
+.footer-requisites dl div { display:flex; gap:5px; white-space:nowrap; }
+.footer-requisites dt,.footer-requisites dd { margin:0; }
+.footer-requisites dd { font-variant-numeric:tabular-nums; }
+.footer-contacts .footer-phone { align-items:end; padding-bottom:0; }
+.footer-contacts a[href^="mailto:"] { align-items:start; padding-top:0; }
